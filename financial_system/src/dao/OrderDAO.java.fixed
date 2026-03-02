@@ -1,0 +1,29 @@
+package src.dao;
+
+import src.models.Order;
+import src.models.OrderDetail;
+import java.sql.*;
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * Data Access Object for ORDER_TABLE and ORDER_DETAIL tables
+ */
+public class OrderDAO {
+    private Connection connection;
+    
+    public OrderDAO(Connection connection) {
+        this.connection = connection;
+    }
+    
+    // 添加 getConnection() 方法
+    public Connection getConnection() {
+        return this.connection;
+    }
+    
+    /**
+     * Create a new order
+     */
+    public boolean createOrder(Order order) throws SQLException {
+        // ... 保持原有代码不变 ...

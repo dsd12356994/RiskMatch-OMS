@@ -1,0 +1,15 @@
+./DatabaseManager.java
+./LocalTestApp.java
+./dao/InventoryDAO.java
+./dao/OrderDAO.java
+./dao/CustomerDAO.java
+./dao/ProductDAO.java
+./models/Order.java
+./models/Product.java
+./models/Customer.java
+./models/OrderDetail.java
+./MainApp.java
+./services/ReportService.java
+./services/ValidationService.java
+./services/OrderService.java
+./services/CustomerService.java
